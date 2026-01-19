@@ -1,0 +1,65 @@
+
+/* @import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+@import "tailwindcss";
+
+@theme {
+  /* 1. Colors (Maps to theme.extend.colors) */
+  --color-primary: #2bee79;
+  --color-background-light: #f6f8f7;
+  --color-background-dark: #102217;
+  --color-secondary-dark: #111814;
+  --color-border-color: #dbe6df;
+
+  /* Fonts (Maps to theme.extend.fontFamily) */
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", sans-serif;
+
+  /* Border Radius (Maps to theme.extend.borderRadius) */
+  --radius-default: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+}
+
+/* Dark Mode */
+
+:root {
+  --background: var(--color-background-light);
+  --foreground: var(--color-secondary-dark);
+}
+
+.dark {
+  --background: var(--color-background-dark);
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-display);
+}
